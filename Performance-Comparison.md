@@ -58,7 +58,14 @@ However, we used another method to check what the figures look like.
 
 `difference index = abs(per_osm - per_mapbox) + abs(per_osm - per_google) + abs(per_mapbox - per_google)`
 
-If the numbers are 0, that means there is no difference between algorithms.
+If the numbers are 0, that means there is no difference between algorithms. <br>
+If the numbers are above 0.2 or way higher (>1.0), that means there is a significant difference between methods.
+
+Among the 227 participants, 66 had journeys with less than 0.1, meaning that no difference was identified between methods. For the others, there were apparent differences from one or two methods. Following a face validation we found the reasons as:
+
+home location distance error | went into the other gate (rear)
+-- | --
+taking more or less turns at corners | choosing a different road
 
 
 
