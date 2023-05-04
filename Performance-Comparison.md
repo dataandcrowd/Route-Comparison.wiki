@@ -49,7 +49,6 @@ and a combo of Gender and SIMDQ (Mean Accuracy):
 
 <br><br>
 
-## 2. What if an algorithm outperformed the others, or *vice versa*?
 We used Kruskal-Wallis statistics to see if there were any statistical differences between algorithms. We used K-W because the data did not conform to the normal distribution assumption. The p-value is higher than 0.05, indicating that there is no statistical difference between the methods.
 
 ```
@@ -57,7 +56,7 @@ We used Kruskal-Wallis statistics to see if there were any statistical differenc
 1 perform   675      4.99     2 0.0824 Kruskal-Wallis
 ```
 
-<br><br>
+## 2. Do we see any individual effects that wasn't captured by the group effect (i.e. ecological fallacy issue)?
 However, we used another method to check what the figures look like. 
 
 `difference index = abs(per_osm - per_mapbox) + abs(per_osm - per_google) + abs(per_mapbox - per_google)`
@@ -67,8 +66,8 @@ If the numbers are above 0.2 or way higher (>1.0), that means there is a signifi
 
 Among the 227 participants, 66 had journeys with less than 0.1, meaning that no difference was identified between methods. For the others, there were apparent differences from one or two methods. Following a face validation we found the reasons as:
 
-:bulb:: home location distance error <br>
-:bulb:: went into the other gate (rear) <br>
-:bulb:: taking more or less turns at corners <br>
-:bulb:: choosing a different road <br>
+:bulb:: Home location distance error <br>
+:bulb:: Went into the other gate (rear) <br>
+:bulb:: Taking more or less turns at corners <br>
+:bulb:: Choosing a different road <br>
 
