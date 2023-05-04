@@ -6,6 +6,8 @@ The point here is that the differences between algorithms are minor, but the fig
   mean_osm sd_osm mean_mapbox sd_mapbox mean_google sd_google
      0.568  0.281       0.553     0.284       0.513     0.281
 ```
+<img src="https://user-images.githubusercontent.com/25252172/236195524-179c3f34-0f59-43ab-9873-ac27c285c482.jpg" width="500" height="400">
+
 <br><br>
 
 Here is what you can see when you distinguish the above result by gender (0 = boy, 1 = girl):
@@ -15,6 +17,8 @@ Here is what you can see when you distinguish the above result by gender (0 = bo
 1      0    0.608       0.592       0.544    97
 2      1    0.540       0.527       0.491   128
 ```
+<img src="https://user-images.githubusercontent.com/25252172/236196904-6286b481-ec04-4c1c-846d-42c3ae6cc2e3.jpg" width="600" height="400">
+
 
 and by SIMD Quintile (1: More Deprived, 5: Less Deprived):
 
