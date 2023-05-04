@@ -63,9 +63,8 @@ If the numbers are above 0.2 or way higher (>1.0), that means there is a signifi
 
 Among the 227 participants, 66 had journeys with less than 0.1, meaning that no difference was identified between methods. For the others, there were apparent differences from one or two methods. Following a face validation we found the reasons as:
 
-home location distance error | went into the other gate (rear)
--- | --
-taking more or less turns at corners | choosing a different road
-
-
+:bulb:: home location distance error <br>
+:bulb:: went into the other gate (rear) <br>
+:bulb:: taking more or less turns at corners <br>
+:bulb:: choosing a different road <br>
 
