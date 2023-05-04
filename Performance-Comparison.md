@@ -11,21 +11,41 @@ The point here is that the differences between algorithms are minor, but the fig
 Here is what you can see when you distinguish the above result by gender (0 = boy, 1 = girl):
 
 ```
-  Gender mean_osm mean_mapbox mean_google
-1      0    0.608       0.592       0.544
-2      1    0.540       0.527       0.491
+  Gender mean_osm mean_mapbox mean_google     n
+1      0    0.608       0.592       0.544    97
+2      1    0.540       0.527       0.491   128
 ```
-<br><br>
 
 and by SIMD Quintile (1: More Deprived, 5: Less Deprived):
 
 ```
-  SIMDQ mean_osm mean_mapbox mean_google
-1     1    0.499       0.467       0.491
-2     2    0.546       0.526       0.505
-3     3    0.592       0.589       0.529
-4     4    0.619       0.612       0.538
-5     5    0.553       0.535       0.501
+  SIMDQ mean_osm mean_mapbox mean_google     n
+1     1    0.499       0.467       0.491    19
+2     2    0.546       0.526       0.505    37
+3     3    0.592       0.589       0.529    38
+4     4    0.619       0.612       0.538    53
+5     5    0.553       0.535       0.501    78
+```
+
+and a combo of Gender and SIMDQ (Mean Accuracy):
+
+```
+   SIMDQ Gender Mapbox Google osm     n
+ 1     1      0  0.487  0.468 0.569   9
+ 2     1      1  0.45   0.512 0.437  10
+ 3     2      0  0.617  0.57  0.664  12
+ 4     2      1  0.483  0.474 0.489  25
+ 5     3      0  0.585  0.615 0.606  15
+ 6     3      1  0.591  0.473 0.583  23
+ 7     4      0  0.588  0.453 0.570  23
+ 8     4      1  0.629  0.604 0.657  30
+ 9     5      0  0.613  0.582 0.624  38
+10     5      1  0.460  0.424 0.485  40
 ```
 
 
+## Difference between gps-revealed route and the shortest time route
+
+![Error](https://user-images.githubusercontent.com/25252172/236171823-8a5334e2-d248-4ff1-8aba-4271072636ab.jpg)
+![Error1](https://user-images.githubusercontent.com/25252172/236174180-ad499014-e44c-440c-a70d-3a593efdaa01.jpg)
+![Error2](https://user-images.githubusercontent.com/25252172/236173959-d8753d5e-b465-4643-9615-095e53ba5f52.jpg)
