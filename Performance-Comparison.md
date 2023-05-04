@@ -1,4 +1,4 @@
-## Performance Comparison
+## 1. Comparison between OSM, Mapbox, and Google: Statistics
 We discovered that **OSM** had the highest accuracy to GPS data at 56.8%, followed by Mapbox and Google at 55.3% and 51.3%, respectively. 
 The point here is that the differences between algorithms are minor, but the figures vary significantly according to the standard deviation.
 
@@ -42,4 +42,23 @@ and a combo of Gender and SIMDQ (Mean Accuracy):
  9     5      0  0.613  0.582 0.624  38
 10     5      1  0.460  0.424 0.485  40
 ```
+
+<br><br>
+
+## 2. What if an algorithm outperformed the others, or *vice versa*?
+We used Kruskal-Wallis statistics to see if there were any statistical differences between algorithms. We used K-W because the data did not conform to the normal distribution assumption. The p-value is higher than 0.05, indicating that there is no statistical difference between the methods.
+
+```
+  .y.         n statistic    df      p method        
+1 perform   675      4.99     2 0.0824 Kruskal-Wallis
+```
+
+<br><br>
+However, we used another method to check what the figures look like. 
+
+`difference index = abs(per_osm - per_mapbox) + abs(per_osm - per_google) + abs(per_mapbox - per_google)`
+
+If the numbers are 0, that means there is no difference between algorithms.
+
+
 
